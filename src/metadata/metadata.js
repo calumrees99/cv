@@ -31,7 +31,7 @@ module.exports = {
       period: 'October 2025 - Present',
       contents: `
 - Owned design and rollout of Datapharm's first internal developer platform (golden path), standardising CI/CD and Terraform patterns across Container Apps workloads.
-- Led the six-month migration of key services from Azure DevOps to GitHub Actions, standardising CI/CD workflows, improving automation, and reducing operational overhead.
+- Leading the company's migration from Azure DevOps to GitHub as the sole engineer: around 160 repositories, each with at least one CI/CD pipeline, across 12 teams. Standardising workflows, improving automation and reducing operational overhead.
 - Defined and rolled out new naming and tagging conventions to improve governance and cost allocation.
 - Contributed to a data environment refresh project: extracted, sanitised, and loaded production-like data into non-production environments to improve testing fidelity.
 - Instrumented .NET containers with native OpenTelemetry and deployed an OpenTelemetry Collector on Container App environment to stream telemetry to Application Insights.
