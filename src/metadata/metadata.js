@@ -23,7 +23,7 @@ module.exports = {
   skills: [
   'Platform Engineering', 'Internal Developer Platforms', 'Developer Experience', 'Platform Architecture',
   'Azure', 'AWS', 'Infrastructure as Code', 'Terraform', 'Bicep', 'Kubernetes', 'AKS', 'Azure Container Apps',
-  'CI/CD', 'GitHub Actions', 'Azure DevOps', 'Docker', 'Observability', 'OpenTelemetry', 'Application Insights',
+  'CI/CD', 'GitHub Actions', 'Azure DevOps', 'Docker', 'Observability', 'OpenTelemetry', 'Application Insights', 'AI Agents',
   ],
   positions: [
     {
@@ -31,7 +31,7 @@ module.exports = {
       period: 'October 2025 - Present',
       contents: `
 - Owned design and rollout of Datapharm's first internal developer platform (golden path), standardising CI/CD and Terraform patterns across Container Apps workloads.
-- Led the migration of a key services from Azure DevOps to GitHub Actions, standardising CI/CD workflows, improving automation, and reducing operational overhead.
+- Led the six-month migration of key services from Azure DevOps to GitHub Actions, standardising CI/CD workflows, improving automation, and reducing operational overhead.
 - Defined and rolled out new naming and tagging conventions to improve governance and cost allocation.
 - Contributed to a data environment refresh project: extracted, sanitised, and loaded production-like data into non-production environments to improve testing fidelity.
 - Instrumented .NET containers with native OpenTelemetry and deployed an OpenTelemetry Collector on Container App environment to stream telemetry to Application Insights.
@@ -42,7 +42,9 @@ module.exports = {
       title: 'Azure DevOps Engineer @ BAE Systems Digital Intelligence',
       period: 'August 2023 – October 2025',
       contents: `
-- Acted as technical lead and escalation point across two concurrent projects: mentoring and leading a five-person team, providing technical leadership and communication between team and delivery/account managers.
+- Acting technical lead for around nine months in 2025, filling a vacant role: led and mentored a five-person team across two concurrent projects, and was the first point of contact for technical advice for both the team and the client.
+- Acted as the escalation point and the link between the team and delivery/account managers.
+- Mentored an apprentice until he could work as the sole engineer on a project, then moved to an advisory role to support him.
 - Selected for the BAE Systems High Potential programme for performance and leadership potential.
 - Supported a platform hosting 250+ services, providing operational and delivery support.
 - Defined and prioritised a backlog of user stories to deliver platform features and reliability improvements.
@@ -58,6 +60,11 @@ module.exports = {
     }
   ],
   projects: [
+    {
+      header: 'AI Software Factory',
+      skills: ['AI Agents', 'Claude Code', 'GitHub Actions', 'Docker', 'Guardrails'],
+      contents: `A proof of concept where Claude picks up approved GitHub issues, builds them in an isolated container and opens pull requests. Changes merge automatically only after every required check passes, and changes to the guardrails themselves need human approval. Next step: a temporary environment for each pull request. https://github.com/calumrees99/bookings`
+    },
     {
       header: 'Daylog - Nursery Management System',
       skills: ['Microservice', 'Event-Driven Architecture', 'Golang', 'PostgreSQL', 'React'],
