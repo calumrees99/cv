@@ -30,6 +30,7 @@ module.exports = {
       period: 'October 2025 - Present',
       contents: `
 - Took a hackathon prototype for a platform orchestrator into production: hardened it, and have owned it since. It now manages around 15 products as code through YAML manifests, with 30 repositories created through it and 86 existing ones brought under its control. Developers can set up a new Container Apps service from a standard template in about an hour.
+- Made least-privilege deployment the default for new services: the orchestrator creates a resource group and a dedicated deployment identity for each repository, so its pipeline can deploy only there. Any wider access must be declared explicitly in the manifest.
 - Using the orchestrator to migrate the company from Azure DevOps to GitHub as sole engineer: around 150 repositories, each with at least one CI/CD pipeline, across 12 teams, while standardising workflows.
 - Defined and rolled out new naming and tagging conventions to improve governance and cost allocation.
 - Contributed to a data environment refresh project: extracted, sanitised, and loaded production-like data into non-production environments to improve testing fidelity.
