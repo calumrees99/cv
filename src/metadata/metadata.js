@@ -61,7 +61,7 @@ module.exports = {
     {
       header: 'AI Software Factory',
       skills: ['AI Agents', 'Claude Code', 'GitHub Actions', 'Docker', 'Guardrails'],
-      contents: `A proof of concept where Claude picks up approved GitHub issues, builds them in an isolated container and opens pull requests. Changes merge automatically only after every required check passes, and changes to the guardrails themselves need human approval. The example app it is building, a bookings website, is only partly built. Next step: a temporary environment for each pull request. https://github.com/calumrees99/bookings`
+      contents: `A proof of concept where Claude picks up approved GitHub issues, builds them in an isolated container and opens pull requests. Changes merge automatically only after every required check passes, and changes to the guardrails themselves need human approval. The example app it is building, a bookings website, is only partly built. Next step: a temporary environment for each pull request. https://github.com/calumrees99/ai-software-factory`
     },
     {
       header: 'Daylog - Nursery Management System',
