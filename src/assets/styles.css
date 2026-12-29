@@ -47,6 +47,7 @@ h1, h2, h3, h4 {
     }
 
     .badge {
+        letter-spacing: normal !important;
         border: 0.07rem solid #868e96;
         color: inherit;
         background-color: inherit;
