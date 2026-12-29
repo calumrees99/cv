@@ -3,11 +3,12 @@ on:
   push:
     branches:
       - main
+  pull_request:
 permissions:
   contents: write
 jobs:
   build-and-deploy:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Setup Node
@@ -16,7 +17,10 @@ jobs:
           node-version: '18.x'
       - run: npm install
       - run: npm run build
+        env:
+          CHROMIUM_PATH: /usr/bin/google-chrome
       - name: Deploy
+        if: github.event_name == 'push'
         uses: JamesIves/github-pages-deploy-action@releases/v4
         with:
           folder: dist
